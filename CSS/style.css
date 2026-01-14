@@ -1,0 +1,23 @@
+h1
+{background-color:rgb(213, 36, 166);
+/*font properties*/
+
+font-size: 50x;
+font-family:Arial,helvetica,sans-serif;
+font-weight:bold;/*<b>*/
+/*100,200,300,700,900*/
+font-style:italic;/*<i>*/
+}
+p
+{
+text-align:center;
+text-transform:uppercase;
+line-height:50px;
+text-decoration-line:underline;
+text-decoration-color:blue;
+text-decoration-style:dotted;
+background-image:url(dog.png);
+background-position: center;
+background-size: contain;
+height:400px;
+};

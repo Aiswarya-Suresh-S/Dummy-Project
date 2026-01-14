@@ -1,0 +1,51 @@
+#container
+{ font-size: 15px;
+    text-align: center;
+    background-color: lightsalmon;
+    border: solid rgb(9, 9, 9);
+    height: 300px;
+    display: flex;
+    /*lex-direction: row;*/
+    justify-content:space-evenly;/*horizontal*/
+    /* Space-around, space-between,space-evenly*/
+    align-items:start;/*vertical*/
+  /*  flex-wrap: wrap;*/
+}
+#item1
+{
+    order: 3;
+}
+
+#item2
+{
+    flex-grow: 1;
+    order: 6;
+}
+.item
+{
+    width: 100px;
+    height: 100px;
+    background-color: blueviolet;
+    border: solid yellow;
+} 
+#item3
+{
+    align-self: center;
+    flex-shrink: 0;/*default is 1 for all*/
+    flex-grow: 3;
+    order: 4;
+}
+#item4
+{
+    order: 2;
+}
+#item5
+{
+    order: 5;
+    align-self: center;
+}
+#item6
+{
+    align-self: end;
+    flex-shrink: 8;
+}
